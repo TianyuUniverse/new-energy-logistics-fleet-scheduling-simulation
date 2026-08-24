@@ -1,0 +1,6 @@
+﻿scenario,method,solver,status,score,completed,expired,completion_rate,distance,gap_to_static
+小规模,静态全局最优,SciPy HiGHS MILP,optimal,2358.63,12.0,0.0,1.0,392.11,0.0
+小规模,最近任务优先,dynamic simulation,completed,1499.7,9.0,3.0,0.75,594.94,858.93
+小规模,综合评分策略,dynamic simulation,completed,1499.7,9.0,3.0,0.75,594.94,858.93
+小规模,最大收益优先,dynamic simulation,completed,1402.54,9.0,3.0,0.75,735.52,956.09
+小规模,多智能体竞价策略,dynamic simulation,completed,1522.62,9.0,3.0,0.75,599.61,836.01

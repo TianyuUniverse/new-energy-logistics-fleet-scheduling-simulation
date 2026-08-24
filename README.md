@@ -14,6 +14,12 @@
 
 ## 运行方式
 
+安装依赖：
+
+```bash
+pip install -r requirements.txt
+```
+
 启动图形界面：
 
 ```bash
@@ -57,13 +63,3 @@ optimization/            # 静态 MILP 精确求解模型
 tests/                   # 基础功能测试
 reports/                 # 实验结果、图表和项目报告
 ```
-
-## 展示视频建议流程
-
-1. 打开 `python main.py`。
-2. 选择“小规模 + 综合评分策略”，点击开始，展示任务动态出现、车辆移动和充电站排队。
-3. 暂停后切换到“最近任务优先”“最大收益优先”或“多智能体竞价策略”，说明策略差异。
-4. 运行 `python train_advanced.py --output reports`，展示 `q_table.json` 和 `annealing_weights.json`。
-5. 运行 `python compare_static_optimal.py --output reports`，展示静态全局最优与动态策略差距。
-6. 运行 `python experiments.py --output reports`，展示生成的 `experiment_summary.csv` 和三张对比图。
-7. 结合报告说明三种规模下不同策略的收益、完成率和充电等待差异。

@@ -1,0 +1,22 @@
+{
+  "normal": {
+    "nearest": 2.0,
+    "max_reward": 1.9767334751886132,
+    "composite": 3.0643653880003585
+  },
+  "urgent": {
+    "nearest": 1.0,
+    "max_reward": 1.5,
+    "composite": 3.0657694364403265
+  },
+  "crowded": {
+    "nearest": 3.0151734252278306,
+    "max_reward": 1.2,
+    "composite": 2.333192801923289
+  },
+  "low_battery": {
+    "nearest": 2.5125992098389456,
+    "max_reward": 0.8,
+    "composite": 3.027122916949031
+  }
+}
